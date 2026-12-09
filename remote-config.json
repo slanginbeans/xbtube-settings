@@ -1,0 +1,3 @@
+{
+  "_about": "XbTube remote settings: read by the app at every start (same format as config.json; only the keys present change anything, and the console's own config.json still wins). Use it to follow YouTube changes without rebuilding: e.g. \"signedInPlayers\", \"browse\", \"player\" client identities and versions."
+}
